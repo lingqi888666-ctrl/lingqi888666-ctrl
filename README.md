@@ -1,94 +1,45 @@
-<div align="center">
-
 # 毛婧怡 · Jingyi Mao
 
-**湖北大学曼城联合学院 · 软件工程本科**  
-AI 算法 · 机器人与智能控制 · 软件开发
+湖北大学曼城联合学院 · 软件工程本科 · 预计 2028 年毕业
 
-关注算法如何落地为可运行的系统，也重视接口设计、测试验证与用户体验。
+我在做无人机自主导航的仿真实验，关注学习到的控制策略能否在不同场景和随机种子下稳定工作。课程项目里，我也做过视频模型微调、拍卖平台和 Java 后端，希望寻找 AI 算法或软件开发实习。
 
-[AI 与机器人](#ai-与机器人) · [Web 与后端](#web-与后端) · [游戏开发](#游戏开发) · [系统与体系结构](#系统与体系结构) · [建模与软件工程](#建模与软件工程)
+## 代表项目
 
-</div>
-
-## 关于我
-
-我是软件工程本科生，具有 AI 应用、机器人竞赛、全栈开发、Java 后端和数据分析项目经历。目前持续开展无人机自主路径规划与强化学习控制研究，希望寻找 **AI 算法、机器人与智能控制、软件开发相关实习机会**。
-
-这里是我的**简历项目展示页**，集中介绍项目目标、实现内容、技术栈与成果。项目详情以展示说明为主，完整源码、模型权重及原始数据不在本仓库发布。团队项目的系统功能与团队奖项均按团队成果表述。
-
-## 代表成果
-
-| 方向 | 代表项目 | 成果与亮点 |
-| --- | --- | --- |
-| 机器人竞赛 | [Aelos 机器人挑战赛](projects/ai-robotics.md#aelos) | 第二十八届中国机器人及人工智能大赛 **全国总决赛二等奖** |
-| AI 应用 | [齿视 AI](projects/ai-robotics.md#dental-ai) | 第十九届中国大学生计算机设计大赛 **中南地区赛一等奖** |
-| 全栈开发 | [NEXUS GEAR 硬件拍卖平台](projects/web-backend.md#nexus-gear) | 注册登录、商品发布、竞价、问答、收藏与响应式界面 |
-| Java 后端 | [电商 RESTful Web Service](projects/web-backend.md#ecommerce-api) | Clean Architecture；交付记录中 **93 项自动化测试通过** |
-| 数据分析 | [全球电商客户行为分析](projects/ai-robotics.md#ecommerce-analysis) | **10 万条记录**，覆盖回归、分类、聚类三类任务 |
-
-## 项目目录
-
-以下按方向归类，覆盖已完成的课程交付、竞赛作品、算法实现及可运行原型。原型和设计类项目在详情中说明交付范围；持续研究与开发的项目单列于后。
-
-### AI 与机器人
-
-| 项目 | 实现与交付 | 技术栈 |
-| --- | --- | --- |
-| [齿视 AI：口腔三维智能辅助诊疗系统](projects/ai-robotics.md#dental-ai) | 五视角图像输入、三维模型重建与展示、辅助分析和报告导出；团队竞赛作品 | Python · FastAPI · 图像处理 · 三维重建 |
-| [Aelos 机器人挑战赛（树莓派版本）](projects/ai-robotics.md#aelos) | 视觉感知、目标定位与动作控制相结合的团队机器人竞赛实践 | Python · OpenCV · ROS · 树莓派 |
-| [通用视频高光剪辑与智能构图](projects/ai-robotics.md#video-highlights) | 本地模型推理流程、关键帧与构图框输出、赛事格式检查及复现包 | Python · Qwen3-VL · Grounding DINO · SAM 2.1 |
-| [三维路径规划与可视化](projects/ai-robotics.md#path-planning) | A*、Theta*、Lazy Theta*，三维障碍环境、视线检测与路径展示 | Python · NumPy · Matplotlib |
-| [全球电商客户行为分析](projects/ai-robotics.md#ecommerce-analysis) | 数据清洗、特征工程、购买金额预测、回头客分类与客户分群 | pandas · scikit-learn · Jupyter |
-
-### Web 与后端
-
-| 项目 | 实现与交付 | 技术栈 |
-| --- | --- | --- |
-| [NEXUS GEAR 硬件拍卖平台](projects/web-backend.md#nexus-gear) | 前后端业务闭环、图片发布、竞价历史、问答、收藏与草稿 | Vue 3 · Node.js · Express · SQLite |
-| [电商 RESTful Web Service](projects/web-backend.md#ecommerce-api) | 商品、购物篮、优惠、模拟支付与订单；分层架构及接口测试 | Java 17 · Spring Boot · Maven · JUnit |
-| [Mike's Motorboats 船艇租赁数据库](projects/web-backend.md#motorboats) | ER 建模、关系模式、建表与测试数据、租赁维护查询及报表 | SQL · MySQL · ERD · UML |
-| [ClipAgent：AI 视频剪辑方案原型](projects/web-backend.md#clipagent) | 需求输入 → 后端调用大模型 → 结构化剪辑建议与时间线展示 | HTML/CSS/JavaScript · Express · 大模型 API |
-
-### 游戏开发
-
-| 项目 | 实现与交付 | 技术栈 |
-| --- | --- | --- |
-| [Dodge Ball / Don't Crash!! 躲避游戏](projects/games.md#dodge-ball) | 游戏状态机、多种障碍、难度与关卡、碰撞动画、最高分保存 | Java · Processing · OOP |
-| [Simple Frustration 桌游模拟器](projects/games.md#simple-frustration) | 可组合规则、双人/四人模式、撤销、确定性验收场景 | Java 17 · Maven · 设计模式 |
-
-### 系统与体系结构
-
-| 项目 | 实现与交付 | 技术栈 |
-| --- | --- | --- |
-| [Linux P2P 聊天程序](projects/systems.md#linux-p2p) | 点对点通信与图形交互界面 | C · Linux · Socket |
-| [CPU 仿真与 RISC-V 汇编](projects/systems.md#cpu-riscv) | CPU 电路与指令执行仿真、测试程序及汇编实现 | Logisim · RISC-V · RARS |
-| [8086 汇编与学生成绩管理](projects/systems.md#assembly-8086) | 成绩管理综合程序，以及字符串、集合和中断处理实践 | 8086 Assembly · MASM · DOSBox |
-
-### 建模与软件工程
-
-| 项目 | 实现与交付 | 方法与工具 |
-| --- | --- | --- |
-| [无线电干扰源定位与搜索清除](projects/modeling-engineering.md#radio-search) | 定位建模、多目标搜索调度、离线仿真、接口适配与实验分析 | MATLAB · Python · 计算几何 · 路线优化 |
-| [Steel Shore Adventure 数字化方案](projects/modeling-engineering.md#steel-shore) | 需求与架构分析、Scrum 交付规划、甘特图、风险与质量方案 | UML · Scrum · 项目规划 |
-
-## 持续研究与开发
-
-| 项目 | 当前工作 | 状态 |
-| --- | --- | --- |
-| [无人机自主路径规划与智能控制](projects/ongoing.md#uav-control) | 强化学习与 AC-MPC、代价参数调节、动态障碍与实验评估 | 在研；已有阶段性实现与实验 |
-| [归航站：强化学习交互式教学游戏](projects/ongoing.md#guihang) | Godot 桌面游戏、Python 学习核心、首关交互与教学设计 | 团队开发中；已有可运行首关 |
-
-## 技术能力
-
-| 领域 | 项目中使用的技术与方法 |
+| 项目 | 我做的工作与交付 |
 | --- | --- |
-| 编程 | Python · Java · C · JavaScript · SQL · Assembly |
-| AI 与算法 | PyTorch · scikit-learn · OpenCV · 强化学习 · MPC · 路径规划 |
-| Web 与后端 | Vue · Node.js / Express · Spring Boot · REST API · 关系型数据库 |
-| 架构与质量 | 面向对象设计 · Clean Architecture · 依赖注入 · JUnit / Mockito / MockMvc · Postman |
-| 工具与协作 | Git / GitHub · Linux · Maven · Jupyter · UML · MATLAB · Processing · Godot |
+| [无人机自主导航与智能控制](projects/ongoing.md#uav-control) | 在三维动态障碍仿真中比较两种 MPC 代价模型。按场景和随机种子配对，复核 60 个检查点的 28,800 条验证记录。研究进行中。 |
+| [通用视频高光剪辑与智能构图](projects/ai-robotics.md#video-highlights) | 担任复赛队长。团队用 Qwen2.5-VL 和 LoRA 生成高光与构图预测，完成 426 段视频的结果校验，抽取 3 段重载复现。 |
+| [NEXUS GEAR 硬件拍卖平台](projects/web-backend.md#nexus-gear) | 基于 Vue 3、Express 和 SQLite 实现商品发布、出价和竞价历史。交付包通过 128 项课程测试，另有前后端专项测试。 |
+| [Java 电商订单 API](projects/web-backend.md#ecommerce-api) | 用分层架构隔离购物篮、折扣、模拟支付与订单规则。交付记录中 93 项自动化测试通过，覆盖重复结账等边界情况。 |
+| [绿洲守卫 · 地图与建造位](projects/games.md#oasis-guard) | 六人团队中负责地图渲染、沿路线的坐标插值和建塔校验。清理地图上的污染堆后，可在解锁的位置建塔。[浏览器试玩](https://mcp.kou.wiki/) |
 
----
+2026 年团队竞赛获奖：第二十八届中国机器人及人工智能大赛 Aelos 机器人挑战赛**全国总决赛二等奖**；第十九届中国大学生计算机设计大赛《齿视 AI》**中南地区赛一等奖**。[机器人项目](projects/ai-robotics.md#aelos) · [齿视 AI 项目](projects/ai-robotics.md#dental-ai)
 
-*项目展示整理于 2026 年 11 月。测试数量来自对应项目已保存的交付验证记录；竞赛奖项为团队成果。*
+## 大二 · 项目与课程设计
+
+| 课程或方向 | 项目与交付 |
+| --- | --- |
+| 无人机路径规划 | [三维搜索算法](projects/ai-robotics.md#path-planning) · A*、Theta* 与 Lazy Theta* 的路径可视化；[学习型控制研究](projects/ongoing.md#uav-control)持续至大三 |
+| 机器人与计算机设计竞赛 | [Aelos 实体机器人](projects/ai-robotics.md#aelos) · 视觉定位与动作执行；[齿视 AI](projects/ai-robotics.md#dental-ai) · 五视角口腔图像、三维展示与报告 |
+| 大数据分析与应用 | [全球电商客户行为分析](projects/ai-robotics.md#ecommerce-analysis) · 10 万条记录，比较购买金额回归、回头客分类与客群聚类 |
+| 合作项目 | [ClipAgent 剪辑方案原型](projects/web-backend.md#clipagent) · 团队负责人，组织汇报，团队原型根据需求生成分段剪辑建议 |
+| 数据库 | [Mike’s Motorboats 船艇租赁数据库](projects/web-backend.md#motorboats) · ER 建模、完整性约束、租赁和维护报表 |
+| 程序设计与数据结构 | [Dodge Ball 躲避游戏](projects/games.md#dodge-ball) · 游戏状态、碰撞与存档；[C 语言数据结构实验](projects/coursework.md#structures) · 订单存储、迷宫回溯、最小生成树 |
+| 系统与体系结构 | [Linux P2P 聊天](projects/systems.md#linux-p2p) · [CPU 仿真与 RISC-V 汇编](projects/systems.md#cpu-riscv) · [8086 成绩管理](projects/systems.md#assembly-8086) |
+
+## 大三 · 项目与课程设计
+
+| 课程或方向 | 项目与交付 |
+| --- | --- |
+| AI 算法竞赛 | [视频高光剪辑与智能构图](projects/ai-robotics.md#video-highlights) · 从多模型推理原型到复赛 LoRA 适配器与校验工具 |
+| 全栈 Web 开发 | [NEXUS GEAR](projects/web-backend.md#nexus-gear) · 全栈拍卖应用；[购物车 API 练习](projects/coursework.md#java-web) · Express 路由及金额汇总 |
+| 软件设计与架构 | [Java 电商订单 API](projects/web-backend.md#ecommerce-api) · 接口、领域规则与自动化测试；[Simple Frustration](projects/games.md#simple-frustration) · 可组合桌游规则、撤销与确定性验收 |
+| 高级编程与计算机网络 | [Java 小型应用](projects/coursework.md#java-web) · 能源资费比较、电影数据库和餐厅卫生评级查询；[网络综合实验](projects/coursework.md#networks) · 拓扑、路由、抓包与 HTTP 验证 |
+| 专题项目与团队开发 | [归航站](projects/ongoing.md#guihang) · Godot 强化学习教学游戏，首关可运行；[绿洲守卫](projects/games.md#oasis-guard) · 浏览器塔防；[行业研究与表达](projects/coursework.md#industry) · 团队海报与个人行业博客 |
+| 软件开发流程 | [Steel Shore Adventure](projects/modeling-engineering.md#steel-shore) · 乐园数字化交付方案；[SkyDrop](projects/coursework.md#skydrop) · 从需求、组件设计到排期与看板 |
+| 数学建模 | [无线电干扰源定位](projects/modeling-engineering.md#radio-search) · 模型、仿真与实验；[历年题练习](projects/coursework.md#modeling) · 多波束测线与生产决策 |
+
+另参与百度飞桨 UP 训练营的低空经济项目，围绕应用场景开展 AI 方案设计。
+
+本仓库收录项目说明和公开演示入口。个人分工在相应条目中说明，课程测试和仿真数据均按当次交付或实验口径记录。
