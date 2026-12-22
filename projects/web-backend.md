@@ -9,6 +9,8 @@
 
 围绕硬件拍卖业务，实现从账户注册、商品发布到竞价及交易信息查看的完整交互流程。在课程 Auctionary starter 基础上完成业务实现、扩展和界面设计。
 
+[源码与启动命令](../demos/nexus-gear/)
+
 - **核心功能：** 注册登录、商品列表与详情、搜索和分类、卖家发布、买家出价、竞价历史、商品问答与个人活动记录。
 - **扩展体验：** 图片上传预览、本地草稿、收藏清单、分页、移动端导航、异常与空状态反馈。
 - **技术栈：** Vue 3、Vue Router、Vite、JavaScript、Node.js、Express、SQLite。
@@ -22,6 +24,8 @@
 **类型：Java 后端与软件架构课程项目｜交付：可运行 HTTP API、自动化测试与接口演示**
 
 通过商品、购物篮、优惠与订单场景，实践业务规则与框架、接口及存储的解耦。
+
+[源码与启动命令](../demos/ecommerce-api/)
 
 - **业务实现：** 商品查询、创建与修改购物篮、应用折扣、模拟支付、订单创建与查询。
 - **架构设计：** Domain / Application / Infrastructure / Presentation 四层；采用 Clean Architecture、Ports and Adapters、依赖倒置、构造器注入与 Repository 接口。

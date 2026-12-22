@@ -1,0 +1,93 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { fork } from 'node:child_process';
+import { once } from 'node:events';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+test('all 12 core services complete seller/buyer journeys against an isolated real backend', { timeout: 15000 }, async t => {
+  const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'auctionary-networking-'));
+  const project = fileURLToPath(new URL('../../', import.meta.url));
+  const root = fs.existsSync(path.join(project, 'app')) ? project : path.join(project, 'backend');
+  const child = fork(path.join(root, 'app/tests/isolated-server.js'), { cwd: directory, stdio: ['ignore', 'pipe', 'pipe', 'ipc'], windowsHide: true });
+  child.stdout.resume();
+  let errors = '';
+  child.stderr.on('data', value => { errors += value; });
+  try {
+    const port = await new Promise((resolve, reject) => {
+      child.once('message', value => resolve(value.port));
+      child.once('error', reject);
+      child.once('exit', code => reject(new Error(`Server exited ${code}: ${errors}`)));
+    });
+    const storage = new Map();
+    globalThis.localStorage = { getItem: key => storage.get(key) ?? null,
+      setItem: (key, value) => storage.set(key, value), removeItem: key => storage.delete(key) };
+    const { auth } = await import('../src/services/session.js');
+    const users = await import('../src/services/authService.js');
+    const core = await import('../src/services/coreService.js');
+    const originalFetch = globalThis.fetch;
+    t.mock.method(globalThis, 'fetch', (url, options) => originalFetch(`http://127.0.0.1:${port}${url.replace(/^\/api/, '')}`, options));
+    const credentials = { email: 'networking@example.com', password: 'Testing82!' };
+    const account = await users.register({ first_name: 'Demo', last_name: 'Player', ...credentials });
+    auth.setSession(await users.login(credentials));
+    assert.equal(auth.session.user_id, account.user_id);
+    assert.ok(storage.get('aerobid-session'));
+    const payload = { name: 'Gaming keyboard', description: 'Mechanical switches and a spare USB cable.', starting_bid: 50, end_date: Date.now() + 3600000 };
+    const created = await core.createItem(payload);
+    const sellerSession = { ...auth.session };
+    assert.equal((await core.item(created.item_id)).name, payload.name);
+    assert.equal((await core.search({ q: 'Gaming', status: 'OPEN' }))[0].item_id, created.item_id);
+    await assert.rejects(core.createItem({ ...payload, description: 'This shit is broken' }), /offensive language/);
+    assert.equal((await core.search()).length, 1);
+    assert.deepEqual(await core.bidHistory(created.item_id), []);
+    assert.deepEqual(await core.questions(created.item_id), []);
+    await assert.rejects(core.placeBid(created.item_id, 60), error => error.status === 403);
+    await assert.rejects(core.askQuestion(created.item_id, 'Do all keys work?'), error => error.status === 403);
+    const buyerCredentials = { email: 'buyer@example.com', password: 'Testing82!' };
+    const buyer = await users.register({ first_name: 'Buyer', last_name: 'Player', ...buyerCredentials });
+    auth.setSession(await users.login(buyerCredentials));
+    const buyerSession = { ...auth.session };
+    await core.placeBid(created.item_id, 60);
+    const details = await core.item(created.item_id);
+    assert.equal(details.current_bid, 60);
+    assert.equal(details.current_bid_holder.user_id, buyer.user_id);
+    assert.equal((await core.bidHistory(created.item_id))[0].amount, 60);
+    assert.equal((await core.search({ status: 'BID' }))[0].item_id, created.item_id);
+    assert.equal((await users.profile(buyer.user_id)).bidding_on[0].item_id, created.item_id);
+    await assert.rejects(core.placeBid(created.item_id, 60), error => error.status === 400);
+    await core.askQuestion(created.item_id, 'Do all keys work?');
+    let entries = await core.questions(created.item_id);
+    assert.equal(entries[0].answer_text, null);
+    const questionId = entries[0].question_id;
+    await assert.rejects(core.askQuestion(created.item_id, 'Is this shit?'), /offensive language/);
+    assert.equal((await core.questions(created.item_id)).length, 1);
+    await assert.rejects(core.answerQuestion(questionId, 'Unauthorized buyer answer'), error => error.status === 403);
+    auth.setSession(sellerSession);
+    await core.answerQuestion(questionId, 'Yes, calibrated.');
+    entries = await core.questions(created.item_id);
+    assert.equal(entries[0].answer_text, 'Yes, calibrated.');
+    await assert.rejects(core.answerQuestion(questionId, 'Fuck off'), /offensive language/);
+    assert.equal((await core.questions(created.item_id))[0].answer_text, 'Yes, calibrated.');
+    await core.answerQuestion(questionId, 'Calibrated with a spare cable.');
+    assert.equal((await core.questions(created.item_id))[0].answer_text, 'Calibrated with a spare cable.');
+    await users.logout();
+    auth.clearSession();
+    auth.setSession(buyerSession);
+    await users.logout();
+    auth.clearSession();
+    assert.equal(storage.has('aerobid-session'), false);
+    await assert.rejects(core.createItem(payload), error => error.status === 401);
+    await assert.rejects(core.placeBid(created.item_id, 70), error => error.status === 401);
+    await assert.rejects(core.askQuestion(created.item_id, 'Hello?'), error => error.status === 401);
+    await assert.rejects(core.answerQuestion(questionId, 'Hello'), error => error.status === 401);
+    assert.equal((await core.bidHistory(created.item_id)).length, 1);
+    assert.equal((await core.questions(created.item_id)).length, 1);
+  } finally {
+    if (child.exitCode === null) { const exited = once(child, 'exit'); child.send('stop'); await exited; }
+    assert.equal(path.dirname(path.resolve(directory)), path.resolve(os.tmpdir()));
+    assert.ok(path.basename(directory).startsWith('auctionary-networking-'));
+    fs.rmSync(directory, { recursive: true, force: true });
+  }
+});

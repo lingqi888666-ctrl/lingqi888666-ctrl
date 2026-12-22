@@ -1,43 +1,48 @@
-<p align="center"><img src="https://raw.githubusercontent.com/lingqi888666-ctrl/lingqi888666-ctrl/main/assets/portfolio/hero.png" width="100%" alt="毛婧怡 Jingyi Mao · AI 算法与软件工程作品集"></p>
+# 毛婧怡 · Jingyi Mao
 
-<p align="center">
-  <a href="https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/index.md"><b>全部项目</b></a>　·　
-  <a href="https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/ai-robotics.md">AI 与机器人</a>　·　
-  <a href="https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/web-backend.md">Web 与后端</a>　·　
-  <a href="https://mcp.kou.wiki/">试玩绿洲守卫 ↗</a>
-</p>
+湖北大学曼城联合学院软件工程本科生，预计 2028 年毕业。正在寻找 **AI 算法 / 软件开发实习**。我的项目集中在强化学习、计算机视觉和全栈应用。
 
-我是毛婧怡，湖北大学曼城联合学院软件工程本科生，预计 2028 年毕业，正在寻找 **AI 算法或软件开发实习**。我在无人机仿真里研究控制策略，也喜欢把算法做成可以操作和检验的作品，例如给视频挑选高光帧，或让玩家在刚清理过的地图上建起第一座塔。
+[在线试玩归航站](https://mcp.kou.wiki/) · [本地运行](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/tree/main/demos) · [项目图廊](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/gallery.md) · [完整项目索引](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/index.md)
 
-## 精选作品
+## 精选项目
 
-<p align="center">
-  <a href="https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/ongoing.md#uav-control"><img src="https://raw.githubusercontent.com/lingqi888666-ctrl/lingqi888666-ctrl/main/assets/portfolio/uav.png" width="32%" alt="飞行控制：两种模型在十个检查点的固定场景验证成功率曲线"></a>
-  <a href="https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/ai-robotics.md#video-highlights"><img src="https://raw.githubusercontent.com/lingqi888666-ctrl/lingqi888666-ctrl/main/assets/portfolio/video.png" width="32%" alt="视频高光：目标画幅的构图示意，查看复赛方案"></a>
-  <a href="https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/web-backend.md#nexus-gear"><img src="https://raw.githubusercontent.com/lingqi888666-ctrl/lingqi888666-ctrl/main/assets/portfolio/nexus.png" width="32%" alt="NEXUS GEAR 硬件拍卖平台首页界面截图，查看项目"></a>
-</p>
+### 归航站 · Harborbound
 
-**[无人机自主导航与智能控制](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/ongoing.md#uav-control)**　`PyTorch`　`MPC`  
-让网络根据环境调节控制器代价，会让无人机更容易到达目标吗？我用相同场景比较两种方案，逐一核对 60 个检查点。在 16 万步检查点，新方案只在三个训练种子中的一个取得了更高成功率。
+`Godot` · `GDScript` · `Q-learning`
 
-**[视频高光剪辑与智能构图](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/ai-robotics.md#video-highlights)**　`Qwen2.5-VL`　`LoRA`  
-我担任复赛队长。团队用弱监督标签训练适配器，为 426 段视频生成高光和构图预测，逐项检查帧序、画幅与坐标边界。重载模型后抽查的 3 段视频，输出与原记录一致。
+已完成的六关强化学习教学游戏。玩家输入指令训练港口机器人，再冻结 Q 表检验它能否复现学到的路线。我参与强化学习教学内容、任务引导和交互设计。
 
-**[NEXUS GEAR 硬件拍卖平台](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/web-backend.md#nexus-gear)**　`Vue 3`　`Express`　`SQLite`  
-卖家可以发布硬件、预览图片、回答提问，买家可以出价和查看竞价历史。我在课程框架上完成前后端功能，交付包通过 128 项课程测试。
+**[在线试玩](https://mcp.kou.wiki/)** · [六关玩法与个人分工](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/games.md#guihang) · [团队仓库（需权限）](https://github.com/kkkkkkooy/Theme-Product)
 
-## 可以试玩的团队作品
+[![归航站 Harborbound 的公开试玩首页](https://raw.githubusercontent.com/lingqi888666-ctrl/lingqi888666-ctrl/main/assets/portfolio/harborbound.jpg)](https://mcp.kou.wiki/)
 
-**绿洲守卫 · Oasis Guard**　浏览器环保塔防  
-我负责地图和建造位。选择一处污染点，清理后在原处建塔，就能看到地图渲染和建造校验怎样响应同一次状态变化。[开始试玩 ↗](https://mcp.kou.wiki/) · [查看我的模块](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/games.md#oasis-guard)
+### 视频高光剪辑与智能构图
 
-## 竞赛获奖
+`Python` · `Qwen2.5-VL` · `LoRA`
 
-- **全国总决赛二等奖**　第二十八届中国机器人及人工智能大赛。三人团队在树莓派机器人上联调视觉定位与移动、转向、搬运动作。[Aelos 机器人挑战赛](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/ai-robotics.md#aelos)
-- **中南地区赛一等奖**　第十九届中国大学生计算机设计大赛。五人团队将五视角口腔照片、三维模型预览与 PDF 报告整合到演示系统。[齿视 AI](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/ai-robotics.md#dental-ai)
+担任复赛队长。团队为 426 段视频生成了高光帧和构图预测，交付前校验帧序、目标画幅与裁剪边界，并在重载模型后抽查输出一致性。
 
-## 更多项目
+**[项目说明](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/ai-robotics.md#video-highlights)** · [运行预测校验样例](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/tree/main/demos/video-validation)
 
-[Java 电商订单 API](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/web-backend.md#ecommerce-api) · [全球电商客户行为分析](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/ai-robotics.md#ecommerce-analysis) · [归航站：强化学习教学游戏](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/ongoing.md#guihang) · [CPU 仿真与 RISC-V](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/systems.md#cpu-riscv)
+### NEXUS GEAR · 硬件拍卖平台
 
-按学年浏览完整目录　**[大二项目与课程设计 →](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/index.md#year-two)**　 **[大三项目与课程设计 →](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/index.md#year-three)**
+`Vue 3` · `Express` · `SQLite`
+
+在课程框架上完成前后端业务。卖家可以发布商品和回答提问，买家可以竞价和查看历史。原交付包通过 128 项课程测试。
+
+**[源码与启动命令](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/tree/main/demos/nexus-gear)** · [项目说明](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/web-backend.md#nexus-gear)
+
+### 无人机自主导航与智能控制
+
+`Python` · `PyTorch` · `MPC`
+
+在动态障碍仿真中对比两种控制代价模型，复核 60 个检查点。在 16 万步检查点，基线的固定场景成功率为 79.51%，加入条件信息的模型为 75.07%。
+
+**[实验设计与结果](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/ongoing.md#uav-control)** · [早期三维路径规划源码](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/tree/main/demos/path-planning)
+
+## 竞赛与其他作品
+
+- **全国总决赛二等奖** · [Aelos 机器人挑战赛](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/ai-robotics.md#aelos)。三人团队在树莓派机器人上联调视觉定位与动作执行。
+- **中南地区赛一等奖** · [齿视 AI](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/ai-robotics.md#dental-ai)。五人团队集成五视角照片输入、三维预览与 PDF 报告。
+- **Java 电商订单 API** · [源码与启动命令](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/tree/main/demos/ecommerce-api)。用 Spring Boot 实现商品、购物篮、优惠和订单接口。
+- **绿洲守卫 · Oasis Guard** · [地图与建造位模块](https://github.com/lingqi888666-ctrl/lingqi888666-ctrl/blob/main/projects/games.md#oasis-guard)。六人团队的环保塔防游戏，我负责地图、敌人路线和建造位。

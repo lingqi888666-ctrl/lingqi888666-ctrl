@@ -1,0 +1,122 @@
+[
+  {
+    "original_name": "Vintage camera and leather case.",
+    "previous_name": "Sony PlayStation 5 console + DualSense",
+    "previous_description": "Original PlayStation 5 disc console with a white DualSense controller, stand and power cable. Tested and ready for your next gaming session.",
+    "name": "Sony PlayStation 5 Pro — 2TB",
+    "display_name": "PlayStation 5 Pro",
+    "category": "Console",
+    "spec": "2TB SSD · PSSR · DualSense",
+    "description": "PlayStation 5 Pro console with 2TB SSD storage and a DualSense controller. Supports PSSR enhanced resolution and advanced ray tracing in compatible games. Disc drive and vertical stand sold separately.",
+    "source": "https://www.playstation.com/en-us/ps5/ps5-pro/",
+    "verified_at": "2026-10-09"
+  },
+  {
+    "original_name": "Mechanical keyboard and blue switches.",
+    "previous_name": "Logitech G910 RGB mechanical keyboard",
+    "previous_description": "Full-size mechanical gaming keyboard with RGB illumination, dedicated gaming keys and an integrated palm rest. Tested keys and a clean USB connection.",
+    "name": "Razer Huntsman V3 Pro Mini 8KHz keyboard",
+    "display_name": "Huntsman V3 Pro Mini 8KHz",
+    "category": "Keyboard",
+    "spec": "60% layout · Analog optical · 8KHz",
+    "description": "Compact 60% keyboard with analog optical switches, adjustable actuation and an 8000Hz polling rate. The current Mini 8KHz model keeps more room on your desk for mouse movement.",
+    "source": "https://www.razer.com/gaming-keyboards/razer-huntsman-v3-pro-8khz/RZ03-05740200-R3U1",
+    "verified_at": "2026-10-09"
+  },
+  {
+    "original_name": "Mountain bike helmet and visor.",
+    "previous_name": "Gigabyte GeForce RTX 3090 Eagle OC",
+    "previous_description": "Triple-fan Eagle OC graphics card for a high-performance PC build. Includes the original cooler; tested display outputs and cleaned before listing.",
+    "name": "NVIDIA GeForce RTX 5090 Founders Edition",
+    "display_name": "GeForce RTX 5090",
+    "category": "Graphics card",
+    "spec": "32GB GDDR7 · Blackwell · DLSS",
+    "description": "NVIDIA Blackwell graphics card with 32GB of GDDR7 memory. Founders Edition design for demanding gaming and creative workloads. Check case clearance and power supply compatibility before bidding.",
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+    "verified_at": "2026-10-09"
+  },
+  {
+    "original_name": "Portable Bluetooth speaker and stand.",
+    "previous_name": "AMD Ryzen 5 2600 desktop processor",
+    "previous_description": "Six-core AM4 desktop processor for a gaming PC upgrade. Processor only; carefully packed for transport. Please check motherboard compatibility.",
+    "name": "AMD Ryzen 7 9850X3D processor",
+    "display_name": "Ryzen 7 9850X3D",
+    "category": "Processor",
+    "spec": "8 cores · 16 threads · AM5",
+    "description": "Zen 5 desktop processor with eight cores, sixteen threads and AMD 3D V-Cache technology. Designed for the AM5 platform; confirm motherboard BIOS support and cooling requirements.",
+    "source": "https://www.amd.com/zh-tw/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9850x3d.html",
+    "verified_at": "2026-10-09"
+  },
+  {
+    "original_name": "Ceramic dinnerware set and bowls.",
+    "previous_name": "Corsair DDR4 memory kit — 16GB (2 × 8GB)",
+    "previous_description": "Two matching 8GB DDR4 desktop memory modules with Corsair heat spreaders. A 16GB kit for your next build; check motherboard compatibility before bidding.",
+    "name": "Corsair VENGEANCE DDR5 CUDIMM — 48GB",
+    "display_name": "VENGEANCE DDR5 CUDIMM",
+    "category": "Memory",
+    "spec": "48GB (2 × 24GB) · 8200MT/s · CL40",
+    "description": "48GB DDR5 CUDIMM kit with two 24GB modules, rated at 8200MT/s CL40. Silver finish. Requires a compatible CUDIMM platform; check the motherboard memory support list.",
+    "source": "https://www.corsair.com/ww/en/p/memory/cmkc48gx5m2x8200c40/vengeance-48gb-2x24gb-ddr5-cudimm-8200mts-cl40-memory-kit-silver-cmkc48gx5m2x8200c40",
+    "verified_at": "2026-10-09"
+  },
+  {
+    "original_name": "Wooden coffee table and shelf.",
+    "previous_name": "Samsung 980 PRO NVMe SSD — 1TB",
+    "previous_description": "1TB M.2 NVMe solid-state drive for games and applications. Original label intact; securely erased and ready for installation.",
+    "name": "Samsung 9100 PRO PCIe 5.0 SSD — 2TB",
+    "display_name": "9100 PRO · 2TB",
+    "category": "Storage",
+    "spec": "2TB · PCIe 5.0 · M.2 2280",
+    "description": "2TB PCIe 5.0 NVMe M.2 2280 SSD for a modern desktop build. Supports sequential reads up to 14,700MB/s for this capacity. Confirm slot compatibility and provide appropriate cooling.",
+    "source": "https://www.samsung.com/us/memory-storage/nvme-ssd/9100-pro-nvme-ssd-sku-mz-vap2t0b-am/",
+    "verified_at": "2026-10-09"
+  },
+  {
+    "original_name": "Smart thermostat, unopened box.",
+    "previous_name": "Logitech G500 wired gaming mouse",
+    "previous_description": "Wired gaming mouse with adjustable sensitivity and side buttons. Cleaned and tested; includes the attached USB cable.",
+    "name": "Razer Basilisk V4 Pro wireless mouse",
+    "display_name": "Basilisk V4 Pro",
+    "category": "Mouse",
+    "spec": "Wireless · Ergonomic · HyperScroll Gen-2",
+    "description": "Current-generation ergonomic wireless mouse with a thumb rest, HyperScroll Tilt Wheel Gen-2 and programmable controls. Supports wireless, Bluetooth and wired connections.",
+    "source": "https://www.razer.com/gaming-mice/razer-basilisk-v4-pro",
+    "verified_at": "2026-10-09"
+  },
+  {
+    "original_name": "Beginner acoustic guitar bundle.",
+    "previous_name": "EIZO Foris FG2421 gaming monitor",
+    "previous_description": "EIZO Foris gaming display with its original stand. Tested picture and controls; includes a power cable. A focused upgrade for your desktop setup.",
+    "name": "ASUS ROG Swift OLED PG27UCWM monitor",
+    "display_name": "ROG Swift OLED PG27UCWM",
+    "category": "Display",
+    "spec": "27-inch · 4K 240Hz · FHD 480Hz",
+    "description": "2026 Tandem RGB OLED gaming monitor with dual-mode 4K 240Hz and Full HD 480Hz operation. Includes DisplayPort 2.1a, HDMI 2.1 and USB-C connectivity.",
+    "source": "https://rog.asus.com/tw/monitors/27-to-31-5-inches/rog-swift-oled-pg27ucwm/",
+    "verified_at": "2026-10-09"
+  },
+  {
+    "original_name": "UV camping tent.",
+    "previous_name": "Logitech G35 gaming headset",
+    "previous_description": "Over-ear gaming headset with a boom microphone and USB connection. Tested audio and microphone; cleaned ear cushions and adjustable headband.",
+    "name": "Razer BlackShark V3 Pro wireless headset",
+    "display_name": "BlackShark V3 Pro",
+    "category": "Audio",
+    "spec": "Wireless · Hybrid ANC · Detachable mic",
+    "description": "Wireless PC gaming headset with hybrid active noise cancellation and a detachable full-band microphone. Black finish; the PC version uses Razer HyperSpeed Wireless Gen-2.",
+    "source": "https://www.razer.com/gaming-headsets/razer-blackshark-v3-pro/RZ04-05400100-R3U1",
+    "verified_at": "2026-10-09"
+  },
+  {
+    "original_name": "Stainless steel cookware set.",
+    "previous_name": "Sony DualSense wireless controller",
+    "previous_description": "White DualSense controller for PlayStation 5. Tested sticks, buttons and charging. Includes a USB charging cable; a spare for your next multiplayer session.",
+    "name": "Sony DualSense Edge controller — Midnight Black",
+    "display_name": "DualSense Edge · Midnight Black",
+    "category": "Controller",
+    "spec": "PS5 · Remappable controls · Black",
+    "description": "Midnight Black DualSense Edge wireless controller for PlayStation 5, with remappable controls, adjustable triggers and interchangeable stick caps. The premium Edge model in the newer black finish.",
+    "source": "https://www.playstation.com/en-gb/accessories/dualsense-edge-wireless-controller/buy-now/product/midnight-black/",
+    "verified_at": "2026-10-09"
+  }
+]

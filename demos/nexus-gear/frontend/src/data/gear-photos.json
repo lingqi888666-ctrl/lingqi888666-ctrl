@@ -1,0 +1,20 @@
+{
+  "Sony PlayStation 5 Pro — 2TB": {
+    "src": "/images/gear/console-current.webp",
+    "alt": "Sony PlayStation 5 Pro — 2TB — reference product photograph",
+    "source": "https://commons.wikimedia.org/wiki/File:PlayStation_5_Pro_no_disc_drive.jpg",
+    "author": "BeatEmUps",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "kind": "photograph"
+  },
+  "NVIDIA GeForce RTX 5090 Founders Edition": {
+    "src": "/images/gear/gpu-current.webp",
+    "alt": "NVIDIA GeForce RTX 5090 Founders Edition — reference product photograph",
+    "source": "https://commons.wikimedia.org/wiki/File:RTX_5090_-_du%C5%BCa_wydajno%C5%9B%C4%87_du%C5%BCym_kosztem_(2160p_30fps_VP9_LQ-96kbit_AAC)-00.00.04.100.png",
+    "author": "ZMASLO",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "kind": "photograph"
+  }
+}
